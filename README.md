@@ -3,7 +3,7 @@
 > [!WARNING]
 > **8-Frame is deprecated and no longer maintained.** 8th Wall now works with the official
 > [A-Frame](https://aframe.io) releases. Use A-Frame 1.8.0 or later with XRExtras 2.0.0 or later
-> and the 8th Wall Engine (`@8thwall/engine-binary`) 2.0.0 or later. To update an existing
+> and the open source 8th Wall Engine (`@8thwall/engine`) 1.0.0 or later. To update an existing
 > project, see [Migrate from 8-Frame to A-Frame](https://8thwall.org/docs/engine/guides/aframe-migration).
 
 8Frame is 8th Wall's modified version of AFrame.  It has the following changes
